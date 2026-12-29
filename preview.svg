@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D0918"/><stop offset="1" stop-color="#25163D"/></linearGradient><linearGradient id="accent"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#C4A7FF"/></linearGradient></defs>
+<rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+<rect x="50" y="50" width="1100" height="575" rx="24" fill="#171027" stroke="#4A3562"/>
+<rect x="50" y="50" width="245" height="575" rx="24" fill="#120C20"/>
+<text x="90" y="120" fill="#F4EDFF" font-family="Arial" font-size="32" font-weight="bold">Violet Eclipse</text>
+<text x="90" y="165" fill="#A99BBE" font-family="Arial" font-size="18">A little darker. A little brighter.</text>
+<rect x="330" y="105" width="770" height="90" rx="16" fill="#25163D"/>
+<circle cx="380" cy="150" r="22" fill="url(#accent)"/>
+<text x="425" y="145" fill="#F4EDFF" font-family="Arial" font-size="22" font-weight="bold">The night has its own colour.</text>
+<text x="425" y="174" fill="#A99BBE" font-family="Arial" font-size="16">Deep violet surfaces with soft lavender highlights.</text>
+<rect x="330" y="225" width="490" height="260" rx="16" fill="#1D1430"/>
+<text x="365" y="275" fill="#C4A7FF" font-family="Arial" font-size="20" font-weight="bold">Palette</text>
+<rect x="365" y="310" width="54" height="54" rx="12" fill="#0D0918"/><rect x="435" y="310" width="54" height="54" rx="12" fill="#171027"/><rect x="505" y="310" width="54" height="54" rx="12" fill="#25163D"/><rect x="575" y="310" width="54" height="54" rx="12" fill="#8B5CF6"/><rect x="645" y="310" width="54" height="54" rx="12" fill="#C4A7FF"/><rect x="715" y="310" width="54" height="54" rx="12" fill="#F4EDFF"/>
+<text x="365" y="410" fill="#EDE5FA" font-family="Arial" font-size="18">Calm contrast. Clear text. Violet glow.</text>
+<rect x="850" y="225" width="250" height="260" rx="16" fill="#25163D"/>
+<rect x="880" y="260" width="190" height="44" rx="12" fill="#8B5CF6"/>
+<text x="975" y="288" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="17" font-weight="bold">Violet action</text>
+<rect x="880" y="325" width="190" height="44" rx="12" fill="#35204F"/>
+<text x="975" y="353" text-anchor="middle" fill="#C4A7FF" font-family="Arial" font-size="17">Secondary</text>
+<text x="90" y="570" fill="#A99BBE" font-family="Arial" font-size="16">VIOLET ECLIPSE · DISCORD THEME</text>
+</svg>
