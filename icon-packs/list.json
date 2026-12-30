@@ -1,0 +1,38 @@
+{
+  "list": [
+    {
+      "id": "voxi-crimson",
+      "name": "Voxi Crimson",
+      "description": "A crisp outline icon pack for Discord's dark crimson interface.",
+      "credits": {
+        "authors": [
+          {
+            "name": "Voxi"
+          }
+        ],
+        "sources": [
+          "https://github.com/PurrrrpuleVoxi/violet-eclipse-japatch"
+        ]
+      },
+      "load": "https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/packs/crimson/",
+      "tree": "https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/trees/crimson.txt"
+    },
+    {
+      "id": "voxi-violet-eclipse",
+      "name": "Violet Eclipse",
+      "description": "A clean outline icon pack for Discord's deep violet interface.",
+      "credits": {
+        "authors": [
+          {
+            "name": "Voxi"
+          }
+        ],
+        "sources": [
+          "https://github.com/PurrrrpuleVoxi/violet-eclipse-japatch"
+        ]
+      },
+      "load": "https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/packs/violet-eclipse/",
+      "tree": "https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/trees/violet-eclipse.txt"
+    }
+  ]
+}
