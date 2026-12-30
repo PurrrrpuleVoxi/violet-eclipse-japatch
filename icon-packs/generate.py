@@ -55,11 +55,12 @@ SHAPES={
 }
 def main():
  for pack in ('crimson','violet-eclipse'):
+  accent, shadow = ('#FF315B','#5A1028') if pack == 'crimson' else ('#B58CFF','#38205F')
   out=ROOT/'packs'/pack/BASE
   out.mkdir(parents=True,exist_ok=True)
   paths=[]
   for name,path in SHAPES.items():
-   svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72"><path d="{path}" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+   svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">\n  <defs><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{accent}"/><stop offset="1" stop-color="{shadow}"/></linearGradient></defs>\n  <g fill="none" stroke-linecap="round" stroke-linejoin="round">\n    <path d="{path}" stroke="{shadow}" stroke-width="9" opacity=".72"/>\n    <path d="{path}" stroke="url(#ink)" stroke-width="6.5"/>\n    <path d="{path}" stroke="#FFF4FA" stroke-width="2.1" opacity=".96"/>\n    <path d="M8 18V9h9 M55 9h9v9 M64 54v9h-9 M17 63H8v-9" stroke="{accent}" stroke-width="2.2" opacity=".9"/>\n  </g>\n  <circle cx="58" cy="14" r="2.2" fill="#FFF"/><circle cx="14" cy="58" r="1.5" fill="{accent}"/>\n</svg>'''
    dest=out/(name+'.png')
    cairosvg.svg2png(bytestring=svg.encode(),write_to=str(dest),output_width=72,output_height=72)
    paths.append(f'{BASE}/{name}.png')
