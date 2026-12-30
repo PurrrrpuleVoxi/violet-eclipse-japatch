@@ -1,0 +1,138 @@
+{
+  "name": "Voxi Crimson",
+  "description": "A deep crimson Discord theme with dark charcoal surfaces, vivid ruby accents, and readable contrast.",
+  "authors": [
+    {
+      "name": "PurrrrpuleVoxi"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#FFF0F1"
+    ],
+    "HEADER_SECONDARY": [
+      "#F2B7BE"
+    ],
+    "TEXT_NORMAL": [
+      "#F7E6E8"
+    ],
+    "TEXT_MUTED": [
+      "#B99A9E"
+    ],
+    "TEXT_LINK": [
+      "#FF8795"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#E66B7B"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FF9AA5"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFE4E7"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#76545A"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#18090D"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#12070A"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#241015"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0D0507"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#8F2638"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#241015"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#18090D"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#12070A"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0D0507"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#30151D"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#30151D"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#48202B"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#48202B"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#63303B"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#74414B"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#12070A"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#C83D53"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#18090D"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#30151D"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#E66B7B"
+    ],
+    "TEXT_DANGER": [
+      "#FF657B"
+    ],
+    "KEYBOARD": [
+      "#0D0507"
+    ],
+    "CHANNEL_ICON": [
+      "#F2B7BE"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0D0507"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#48202B"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#63303B"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFF0F1",
+    "PRIMARY_200": "#FFD4D9",
+    "PRIMARY_300": "#F2B7BE",
+    "PRIMARY_360": "#E66B7B",
+    "PRIMARY_400": "#C83D53",
+    "PRIMARY_500": "#8F2638",
+    "PRIMARY_600": "#63303B",
+    "PRIMARY_630": "#48202B",
+    "PRIMARY_660": "#30151D",
+    "PRIMARY_700": "#241015",
+    "PRIMARY_800": "#0D0507",
+    "BRAND_260": "#FF9AA5",
+    "BRAND_360": "#E66B7B",
+    "BRAND_500": "#C83D53",
+    "BRAND_560": "#A82F45",
+    "WHITE_500": "#FFF0F1",
+    "YELLOW_300": "#F2C879",
+    "GREEN_360": "#75D6B0",
+    "RED_400": "#FF657B"
+  },
+  "spec": 2
+}
