@@ -1,43 +1,36 @@
-# Violet Eclipse
+# Violet Eclipse + Voxi Crimson
 
-A deep-violet Discord theme with luminous lavender accents, dark surfaces, and readable contrast.
+Two dark Discord colour themes and matching **Discord in-app UI icon packs** for JaPatch.
 
-## Palette
+## Themes
 
-| Role | Colour |
-|---|---|
-| Deep background | `#0D0918` |
-| Main surface | `#171027` |
-| Raised surface | `#25163D` |
-| Violet accent | `#8B5CF6` |
-| Lavender accent | `#C4A7FF` |
-| Main text | `#F4EDFF` |
+| Theme | Style | Install URL |
+|---|---|---|
+| Violet Eclipse | Deep violet surfaces with lavender accents | [theme.json](https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/theme.json) |
+| Voxi Crimson | Near-black surfaces with ruby/crimson accents | [crimson.json](https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/crimson.json) |
 
-## Install
+To install, enable JaPatch's **Custom themes** patch, then add the relevant raw JSON URL in Discord's theme settings.
 
-1. Open the raw theme file: [theme.json](https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/theme.json).
-2. Copy its URL.
-3. In your patched Discord client, open **Settings → Custom Themes** (the exact label can vary by client).
-4. Choose **Install / Add theme from URL**, paste the raw URL, and confirm.
-5. Select **Violet Eclipse**.
+## Discord UI icon packs
 
-This theme uses the legacy Vendetta-style JSON theme format (spec 2), which JaPatch's Custom Themes patch is designed to import. Compatibility can vary with Discord and patch versions.
+These replace icons **inside Discord itself**—navigation, channels, chat, settings, media, profile and common actions. They are not Android home-screen icons.
 
-## Matching icon collections
+- [Voxi Crimson icon pack](https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/packs/crimson/)
+- [Violet Eclipse icon pack](https://raw.githubusercontent.com/PurrrrpuleVoxi/violet-eclipse-japatch/main/icon-packs/packs/violet-eclipse/)
+- [Icon pack catalogue](icon-packs/list.json)
+- [Icon pack installation guide](icon-packs/README.md)
 
-The repository now includes two coordinated SVG icon sets:
+Enable JaPatch's **Icon packs** patch and install one of the Themes+-format packs. Discord tints the monochrome glyphs using its UI colours.
 
-- [Violet Eclipse icons](icons/violet-eclipse/) — deep-violet tiles with lavender details.
-- [Crimson icons](icons/crimson/) — near-black tiles with crimson accents.
+## Repository contents
 
-Each collection currently includes Discord, Settings, Messages, Browser, Music, and Gallery icons. The SVG files are scalable and can be converted to PNG when a launcher requires raster icons.
+- `theme.json` — Violet Eclipse colour theme.
+- `crimson.json` — Voxi Crimson colour theme.
+- `icon-packs/` — Themes+ compatible Discord UI icon packs, catalogue and generator.
+- `preview.svg` — Violet Eclipse palette preview.
 
-## Files
+## Compatibility
 
-- `theme.json` — installable Violet Eclipse theme.
-- `preview.svg` — palette preview.
-- `icons/` — matching theme icon collections.
+Theme files use the legacy Vendetta-style JSON spec 2 format supported by JaPatch's Custom themes patch. Icon packs use the Themes+ layout supported by JaPatch's Icon packs patch. Discord and patch updates can change compatibility; use a matching JaPatch build.
 
-## Credits
-
-Created for the Violet Eclipse project by @PurrrrpuleVoxi.
+Created for the Voxi theme collection by @PurrrrpuleVoxi.
