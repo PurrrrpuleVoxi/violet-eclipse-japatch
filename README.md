@@ -23,10 +23,20 @@ A deep-violet Discord theme with luminous lavender accents, dark surfaces, and r
 
 This theme uses the legacy Vendetta-style JSON theme format (spec 2), which JaPatch's Custom Themes patch is designed to import. Compatibility can vary with Discord and patch versions.
 
+## Matching icon collections
+
+The repository now includes two coordinated SVG icon sets:
+
+- [Violet Eclipse icons](icons/violet-eclipse/) — deep-violet tiles with lavender details.
+- [Crimson icons](icons/crimson/) — near-black tiles with crimson accents.
+
+Each collection currently includes Discord, Settings, Messages, Browser, Music, and Gallery icons. The SVG files are scalable and can be converted to PNG when a launcher requires raster icons.
+
 ## Files
 
-- `theme.json` — installable theme.
-- `preview.svg` — simple palette preview.
+- `theme.json` — installable Violet Eclipse theme.
+- `preview.svg` — palette preview.
+- `icons/` — matching theme icon collections.
 
 ## Credits
 
